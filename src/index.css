@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e4e8ef);
+}
+
+.app {
+  width: 520px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.search {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: #4caf50;
+}
+
+.note-input {
+  background: #fafafa;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #eee;
+}
+
+.note-input textarea {
+  width: 100%;
+  min-height: 110px;
+  max-height: 220px;
+  overflow-y: auto;
+  border: none;
+  resize: none;
+  font-size: 14px;
+  outline: none;
+  background: transparent;
+}
+
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.colors {
+  display: flex;
+  gap: 10px;
+}
+
+.color {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.color:hover {
+  transform: scale(1.15);
+}
+
+.color.active {
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.15);
+}
+
+button {
+  padding: 8px 26px;
+  background: linear-gradient(135deg, #4caf50, #43a047);
+  border: none;
+  border-radius: 999px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.35);
+}
+
+.note-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.note-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+.note-text {
+  margin-bottom: 10px;
+}
+
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.delete-btn {
+  align-self: flex-end;
+  background: transparent;
+  border: none;
+  font-size: 12px;
+  font-weight: 500;
+  color: #444;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: #d32f2f;
+}
+
